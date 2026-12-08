@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Namana Shankar - Software Engineer specializing in CSE (Data Science), Full-Stack Development, and Problem Solving.">
+  <meta name="author" content="Namana Shankar">
+  <meta name="theme-color" content="#5B7A57">
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Namana Shankar | Software Engineer Portfolio">
+  <meta property="og:description" content="Software Engineer | CSE (Data Science) — Building resilient software, data-driven systems, and clean web applications.">
+  <meta property="og:url" content="https://Namana-code.github.io/">
+  <meta property="og:image" content="WhatsApp Image 2026-10-07 at 9.49.09 AM.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Namana Shankar | Software Engineer Portfolio">
+  <meta name="twitter:description" content="Software Engineer | CSE (Data Science) — Building resilient software, data-driven systems, and clean web applications.">
+
+  <link rel="canonical" href="https://Namana-code.github.io/">
+  <title>Namana Shankar | Software Engineer</title>
+
+  <!-- Modern Professional Typography (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================================================= -->
+  <!-- MOBILE TOP BAR (VISIBLE ON SCREENS <= 1024px)              -->
+  <!-- ========================================================= -->
+  <header class="mobile-header" id="mobile-header" aria-label="Mobile Navigation Bar">
+    <div class="mobile-header-container">
+      <a href="#hero" class="mobile-logo" aria-label="Home">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span>Namana<span class="logo-accent">.</span></span>
+      </a>
+
+      <div class="mobile-header-actions">
+        <button id="theme-toggle" class="theme-toggle-btn mobile-theme-btn" aria-label="Toggle dark mode" title="Toggle theme">
+          <span class="theme-toggle-indicator">
+            <span class="theme-icon light-icon" aria-hidden="true">&#9788;</span>
+            <span class="theme-icon dark-icon" aria-hidden="true">&#9790;</span>
+          </span>
+          <span class="theme-label-text">Theme</span>
+        </button>
+
+        <button id="sidebar-toggle-btn" class="sidebar-toggle-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- VERTICAL NAVIGATION SIDEBAR (LEFT SIDE)                   -->
+  <!-- ========================================================= -->
+  <aside class="sidebar" id="sidebar" aria-label="Main Navigation">
+    <div class="sidebar-inner">
+
+      <!-- Sidebar Profile Header -->
+      <div class="sidebar-header">
+        <div class="sidebar-avatar-wrap">
+          <div class="sidebar-avatar-frame">
+            <img src="WhatsApp Image 2026-10-07 at 9.49.09 AM.jpeg" alt="Namana Shankar" class="sidebar-avatar-img">
+          </div>
+          <span class="sidebar-status-pip" aria-hidden="true" title="Open to opportunities"></span>
+        </div>
+        <div class="sidebar-title-group">
+          <a href="#hero" class="sidebar-logo">
+            Namana Shankar
+          </a>
+          <div class="sidebar-subtitle">
+            <span class="status-dot-pulse" aria-hidden="true"></span>
+            <span class="rank-text">Software Engineer</span>
+          </div>
+        </div>
+
+        <button id="sidebar-close-btn" class="sidebar-close-btn" aria-label="Close navigation menu">
+          &#10005;
+        </button>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="sidebar-nav" aria-label="Sidebar Sections">
+        <ul class="sidebar-menu-list" role="list">
+          <li class="sidebar-menu-item">
+            <a href="#hero" class="sidebar-link active" data-section="hero" aria-current="page">
+              <span class="nav-num" aria-hidden="true">00</span>
+              <span class="link-text">Home</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="#about" class="sidebar-link" data-section="about">
+              <span class="nav-num" aria-hidden="true">01</span>
+              <span class="link-text">About Me</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="#skills" class="sidebar-link" data-section="skills">
+              <span class="nav-num" aria-hidden="true">02</span>
+              <span class="link-text">Skills</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="#timeline" class="sidebar-link" data-section="timeline">
+              <span class="nav-num" aria-hidden="true">03</span>
+              <span class="link-text">Timeline</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="#projects" class="sidebar-link" data-section="projects">
+              <span class="nav-num" aria-hidden="true">04</span>
+              <span class="link-text">Projects</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="#certifications" class="sidebar-link" data-section="certifications">
+              <span class="nav-num" aria-hidden="true">05</span>
+              <span class="link-text">Certifications</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="#video-showcase" class="sidebar-link" data-section="video-showcase">
+              <span class="nav-num" aria-hidden="true">06</span>
+              <span class="link-text">Highlight Reel</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="#testimonials" class="sidebar-link" data-section="testimonials">
+              <span class="nav-num" aria-hidden="true">07</span>
+              <span class="link-text">Testimonials</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="#chat" class="sidebar-link" data-section="chat">
+              <span class="nav-num" aria-hidden="true">08</span>
+              <span class="link-text">Assistant</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="#contact" class="sidebar-link" data-section="contact">
+              <span class="nav-num" aria-hidden="true">09</span>
+              <span class="link-text">Contact</span>
+              <span class="nav-chevron" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Sidebar Footer -->
+      <div class="sidebar-footer">
+        <button id="theme-toggle-sidebar" class="theme-toggle-btn sidebar-theme-btn" aria-label="Toggle dark mode" title="Toggle theme">
+          <span class="theme-toggle-indicator">
+            <span class="theme-icon light-icon" aria-hidden="true">&#9788;</span>
+            <span class="theme-icon dark-icon" aria-hidden="true">&#9790;</span>
+          </span>
+          <span class="theme-label-text" id="theme-status-text">Light Mode</span>
+        </button>
+
+        <div class="sidebar-status-box">
+          <span class="status-dot-pulse" aria-hidden="true"></span>
+          <span class="stat-text">Open for Internships &amp; Roles</span>
+        </div>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- Mobile Backdrop Overlay -->
+  <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
+
+  <!-- ========================================================= -->
+  <!-- MAIN CONTENT CONTAINER                                    -->
+  <!-- ========================================================= -->
+  <main id="main-content">
+
+    <!-- ======================================================= -->
+    <!-- SECTION 1: HERO (CREAM)                                 -->
+    <!-- ======================================================= -->
+    <section id="hero" class="section section-cream hero-section" aria-labelledby="hero-title">
+      <div class="hero-ambient-shapes" aria-hidden="true">
+        <span class="ambient-blob blob-sage"></span>
+        <span class="ambient-blob blob-pink"></span>
+      </div>
+
+      <div class="container hero-container">
+
+        <!-- Hero Text & Introduction -->
+        <div class="hero-content reveal">
+          <div class="hero-badge-wrap">
+            <span class="pill-badge badge-sage">
+              <span class="status-dot-pulse" aria-hidden="true"></span>
+              Available for Internships &amp; Placements
+            </span>
+            <span class="pill-badge badge-pink">B.E. CSE (Data Science)</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 id="hero-title" class="hero-title">
+            Namana Shankar<span class="title-accent">.</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Software Engineer <span class="tagline-divider">|</span> CSE (Data Science)
+          </p>
+
+          <p class="hero-intro">
+            Passionate about designing resilient software, intuitive web applications, and data-driven solutions. Combining strong fundamentals in Data Structures, Algorithms, Python, Java, and C to turn complex problems into clean, maintainable engineering.
+          </p>
+
+          <!-- Call-to-Action Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+            <a href="DOC-20261005-WA0073.pdf" download="Namana_Shankar_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <span class="btn-icon" aria-hidden="true">&#10515;</span>
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Profile Card -->
+        <div class="hero-media reveal">
+          <div class="hero-profile-card">
+            <div class="hero-photo-frame">
+              <img src="WhatsApp Image 2026-10-07 at 9.49.09 AM.jpeg" alt="Namana Shankar - Software Engineer" class="hero-photo-img">
+              <div class="photo-live-pill">
+                <span class="status-dot-pulse" aria-hidden="true"></span>
+                Open to Work
+              </div>
+            </div>
+
+            <div class="hero-card-details">
+              <div class="hero-metrics-row">
+                <div class="hero-metric">
+                  <span class="metric-val">7.10</span>
+                  <span class="metric-lbl">CGPA</span>
+                </div>
+                <div class="hero-metric">
+                  <span class="metric-val">4+</span>
+                  <span class="metric-lbl">Projects</span>
+                </div>
+                <div class="hero-metric">
+                  <span class="metric-val">CSE</span>
+                  <span class="metric-lbl">Data Science</span>
+                </div>
+              </div>
+
+              <div class="skill-chips-row">
+                <span class="soft-chip">Python</span>
+                <span class="soft-chip">Java</span>
+                <span class="soft-chip">C</span>
+                <span class="soft-chip">HTML / CSS</span>
+                <span class="soft-chip">DSA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SECTION 2: ABOUT ME (SAGE)                              -->
+    <!-- ======================================================= -->
+    <section id="about" class="section section-sage about-section" aria-labelledby="about-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-eyebrow">01 &middot; Profile &amp; Background</span>
+          <h2 id="about-title" class="section-title">About Me</h2>
+          <p class="section-subtitle">Engineering mindset grounded in computer science fundamentals, data analytics, and thoughtful execution.</p>
+        </header>
+
+        <div class="about-grid">
+
+          <!-- Column 1: Profile Card with Existing Photograph -->
+          <div class="about-card-col reveal">
+            <div class="surface-card about-profile-card">
+              <div class="about-avatar-wrapper">
+                <div class="about-photo-frame">
+                  <img src="WhatsApp Image 2026-10-07 at 9.49.09 AM.jpeg" alt="Namana Shankar - Software Engineer" class="about-photo-img">
+                </div>
+              </div>
+
+              <div class="about-quick-specs">
+                <div class="spec-row">
+                  <span class="spec-label">Name</span>
+                  <span class="spec-value">Namana Shankar</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label">Degree</span>
+                  <span class="spec-value">B.E. CSE (Data Science)</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label">Institute</span>
+                  <span class="spec-value">AIT, Chikkamagaluru</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label">Location</span>
+                  <span class="spec-value">Karnataka, India</span>
+                </div>
+                <div class="spec-row">
+                  <span class="spec-label">Status</span>
+                  <span class="spec-value status-available">
+                    <span class="status-dot-pulse" aria-hidden="true"></span> Open to Roles
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Bio, Career Highlights & Personal Interests -->
+          <div class="about-narrative-col reveal">
+
+            <div class="surface-card about-bio-panel">
+              <h3 class="about-subheading">Software Engineer &bull; Full-Stack &amp; Data Science</h3>
+              <p class="about-paragraph">
+                I am a passionate software engineer and Computer Science undergraduate specializing in <strong>Data Science</strong> at Adichunchanagiri Institute of Technology. I am driven by the craft of building scalable web systems, data-driven applications, and writing clean, reliable code that solves real-world challenges.
+              </p>
+              <p class="about-paragraph">
+                With a strong foundational grasp of <strong>C, Java, Python</strong>, and modern frontend technologies, I enjoy dissecting complex systems, creating algorithmic solutions, and translating business logic into intuitive user experiences.
+              </p>
+            </div>
+
+            <!-- Career Highlights -->
+            <div class="about-highlights-section">
+              <h4 class="about-group-title">Career Highlights</h4>
+              <div class="highlights-grid">
+
+                <div class="highlight-item">
+                  <div class="highlight-icon" aria-hidden="true">&#127891;</div>
+                  <div class="highlight-body">
+                    <h5 class="highlight-title">B.E. in CSE (Data Science)</h5>
+                    <p class="highlight-desc">Adichunchanagiri Institute of Technology (CGPA: 7.10). Deep coursework in Data Structures, Algorithms, and Analytics.</p>
+                  </div>
+                </div>
+
+                <div class="highlight-item">
+                  <div class="highlight-icon" aria-hidden="true">&#9889;</div>
+                  <div class="highlight-body">
+                    <h5 class="highlight-title">Smart Solar Energy Project</h5>
+                    <p class="highlight-desc">Engineered an automated street lighting system utilizing LDR sensors, charge controllers, and energy optimization logic.</p>
+                  </div>
+                </div>
+
+                <div class="highlight-item">
+                  <div class="highlight-icon" aria-hidden="true">&#128187;</div>
+                  <div class="highlight-body">
+                    <h5 class="highlight-title">Unix &amp; Systems Training</h5>
+                    <p class="highlight-desc">Completed Introduction to Unix on Infosys Springboard, mastering bash automation, shell scripting, and CLI utilities.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Personal Interests -->
+            <div class="about-interests-section">
+              <h4 class="about-group-title">Focus Areas &amp; Interests</h4>
+              <div class="interests-tags-wrap">
+                <span class="interest-pill">Problem Solving &amp; DSA</span>
+                <span class="interest-pill">Data Analytics &amp; Science</span>
+                <span class="interest-pill">Clean Web Architecture</span>
+                <span class="interest-pill">UI/UX &amp; Minimalist Design</span>
+                <span class="interest-pill">IoT &amp; Embedded Logic</span>
+                <span class="interest-pill">Continuous Learning</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SECTION 3: TECHNICAL SKILLS (BABY PINK)                 -->
+    <!-- ======================================================= -->
+    <section id="skills" class="section section-pink skills-section" aria-labelledby="skills-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-eyebrow">02 &middot; Capabilities</span>
+          <h2 id="skills-title" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Core programming languages, web technologies, and analytical toolchains strengthened through coursework and hands-on engineering projects.</p>
+        </header>
+
+        <!-- Category Filter Pills -->
+        <div class="skills-filter-bar reveal" role="tablist" aria-label="Skill Categories">
+          <button type="button" class="btn-filter-pill active" data-filter="all" role="tab" aria-selected="true">
+            All Skills
+          </button>
+          <button type="button" class="btn-filter-pill" data-filter="languages" role="tab" aria-selected="false">
+            Languages
+          </button>
+          <button type="button" class="btn-filter-pill" data-filter="frontend" role="tab" aria-selected="false">
+            Frontend
+          </button>
+          <button type="button" class="btn-filter-pill" data-filter="core-data" role="tab" aria-selected="false">
+            Core &amp; Data
+          </button>
+          <button type="button" class="btn-filter-pill" data-filter="tools" role="tab" aria-selected="false">
+            Tools &amp; Systems
+          </button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid-container">
+
+          <!-- Category 1: Programming Languages -->
+          <article class="surface-card skill-card reveal" data-category="languages">
+            <div class="skill-card-header">
+              <div class="skill-category-badge">
+                <span class="badge-icon" aria-hidden="true">&#9889;</span>
+                <span class="badge-title">Languages</span>
+              </div>
+              <span class="skill-level-tag">Core Stack</span>
+            </div>
+
+            <p class="skill-card-desc">
+              Strong foundations in compiled, object-oriented, and scripting languages for problem solving and backend logic.
+            </p>
+
+            <ul class="skills-metric-list" role="list">
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency: 88%">
+                  <div class="progress-fill fill-sage" style="--target-width: 88%;"></div>
+                </div>
+                <span class="skill-note">Data manipulation, scripting, algorithms</span>
+              </li>
+
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Java proficiency: 82%">
+                  <div class="progress-fill fill-pink" style="--target-width: 82%;"></div>
+                </div>
+                <span class="skill-note">OOP design patterns, collections, data structures</span>
+              </li>
+
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">C</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="C proficiency: 80%">
+                  <div class="progress-fill fill-sage" style="--target-width: 80%;"></div>
+                </div>
+                <span class="skill-note">Memory management, pointers, system execution</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Frontend & Web Architecture -->
+          <article class="surface-card skill-card reveal" data-category="frontend">
+            <div class="skill-card-header">
+              <div class="skill-category-badge">
+                <span class="badge-icon" aria-hidden="true">&#127760;</span>
+                <span class="badge-title">Frontend</span>
+              </div>
+              <span class="skill-level-tag">UI / UX</span>
+            </div>
+
+            <p class="skill-card-desc">
+              Crafting accessible, responsive web interfaces with clean semantic markup and modern styling.
+            </p>
+
+            <ul class="skills-metric-list" role="list">
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-percent">92%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency: 92%">
+                  <div class="progress-fill fill-sage" style="--target-width: 92%;"></div>
+                </div>
+                <span class="skill-note">Semantic hierarchy, ARIA, accessibility</span>
+              </li>
+
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">CSS3 / Styling</span>
+                  <span class="skill-percent">86%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency: 86%">
+                  <div class="progress-fill fill-pink" style="--target-width: 86%;"></div>
+                </div>
+                <span class="skill-note">Flexbox, CSS Grid, responsive layouts, animations</span>
+              </li>
+
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">JavaScript (ES6+)</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency: 78%">
+                  <div class="progress-fill fill-sage" style="--target-width: 78%;"></div>
+                </div>
+                <span class="skill-note">DOM manipulation, async logic, interactive UI</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Core CS & Data Science -->
+          <article class="surface-card skill-card reveal" data-category="core-data">
+            <div class="skill-card-header">
+              <div class="skill-category-badge">
+                <span class="badge-icon" aria-hidden="true">&#128202;</span>
+                <span class="badge-title">Core &amp; Data</span>
+              </div>
+              <span class="skill-level-tag">Analytical</span>
+            </div>
+
+            <p class="skill-card-desc">
+              Algorithmic problem solving, data structure optimization, and statistical data modeling.
+            </p>
+
+            <ul class="skills-metric-list" role="list">
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">Data Structures (DSA)</span>
+                  <span class="skill-percent">84%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100" aria-label="DSA proficiency: 84%">
+                  <div class="progress-fill fill-sage" style="--target-width: 84%;"></div>
+                </div>
+                <span class="skill-note">Arrays, linked lists, trees, complexity analysis</span>
+              </li>
+
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">Problem Solving</span>
+                  <span class="skill-percent">86%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="Problem solving proficiency: 86%">
+                  <div class="progress-fill fill-pink" style="--target-width: 86%;"></div>
+                </div>
+                <span class="skill-note">Algorithmic debugging, optimization logic</span>
+              </li>
+
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">Data Science &amp; Analysis</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="Data Science proficiency: 78%">
+                  <div class="progress-fill fill-sage" style="--target-width: 78%;"></div>
+                </div>
+                <span class="skill-note">Pattern recognition, statistical analysis</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Tools, Systems & Embedded -->
+          <article class="surface-card skill-card reveal" data-category="tools">
+            <div class="skill-card-header">
+              <div class="skill-category-badge">
+                <span class="badge-icon" aria-hidden="true">&#128736;</span>
+                <span class="badge-title">Tools &amp; Systems</span>
+              </div>
+              <span class="skill-level-tag">Workflow</span>
+            </div>
+
+            <p class="skill-card-desc">
+              Development environments, system scripting, version control, and embedded sensor integration.
+            </p>
+
+            <ul class="skills-metric-list" role="list">
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">Unix / Linux</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Unix proficiency: 82%">
+                  <div class="progress-fill fill-sage" style="--target-width: 82%;"></div>
+                </div>
+                <span class="skill-note">Infosys Springboard certified, bash, CLI tools</span>
+              </li>
+
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">Git &amp; Version Control</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Git proficiency: 80%">
+                  <div class="progress-fill fill-pink" style="--target-width: 80%;"></div>
+                </div>
+                <span class="skill-note">Branching, commit hygiene, GitHub workflow</span>
+              </li>
+
+              <li class="skill-metric-item">
+                <div class="metric-info">
+                  <span class="skill-name">IoT &amp; Hardware Sensors</span>
+                  <span class="skill-percent">76%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100" aria-label="IoT proficiency: 76%">
+                  <div class="progress-fill fill-sage" style="--target-width: 76%;"></div>
+                </div>
+                <span class="skill-note">LDR sensors, power controllers, solar circuits</span>
+              </li>
+            </ul>
+          </article>
+
+        </div>
+
+        <!-- Additional Toolchain Strip -->
+        <div class="skills-dock-footer reveal">
+          <div class="dock-title">
+            <span class="status-dot-pulse" aria-hidden="true"></span>
+            <span>Additional Toolchain &amp; Competencies</span>
+          </div>
+          <div class="dock-chips-container">
+            <span class="tech-chip">VS Code</span>
+            <span class="tech-chip">Bash Scripting</span>
+            <span class="tech-chip">Object-Oriented Design</span>
+            <span class="tech-chip">Solar Controllers</span>
+            <span class="tech-chip">Responsive UI</span>
+            <span class="tech-chip">Web Standards</span>
+            <span class="tech-chip">GitHub Workflow</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SECTION 4: TIMELINE (CREAM)                             -->
+    <!-- ======================================================= -->
+    <section id="timeline" class="section section-cream timeline-section" aria-labelledby="timeline-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-eyebrow">03 &middot; Education &amp; Milestones</span>
+          <h2 id="timeline-title" class="section-title">Career &amp; Education Timeline</h2>
+          <p class="section-subtitle">A progression through academic excellence, specialized coursework, and hands-on engineering projects.</p>
+        </header>
+
+        <!-- Timeline Filter Bar -->
+        <div class="timeline-filter-bar reveal" role="tablist" aria-label="Timeline Categories">
+          <button type="button" class="btn-timeline-filter active" data-timeline-filter="all" role="tab" aria-selected="true">
+            All Milestones
+          </button>
+          <button type="button" class="btn-timeline-filter" data-timeline-filter="education" role="tab" aria-selected="false">
+            Education
+          </button>
+          <button type="button" class="btn-timeline-filter" data-timeline-filter="projects" role="tab" aria-selected="false">
+            Projects &amp; Certifications
+          </button>
+        </div>
+
+        <!-- Timeline Track -->
+        <div class="timeline-track-wrapper">
+          <div class="timeline-spine" aria-hidden="true"></div>
+
+          <div class="timeline-cards-list">
+
+            <article class="timeline-item reveal" data-timeline-cat="projects">
+              <div class="timeline-node-marker" aria-hidden="true">
+                <span class="node-inner-dot"></span>
+              </div>
+              <div class="timeline-card surface-card">
+                <div class="timeline-card-header">
+                  <span class="timeline-date-badge">Present</span>
+                  <span class="timeline-pill pill-active">
+                    <span class="status-dot-pulse" aria-hidden="true"></span> Seeking Opportunities
+                  </span>
+                </div>
+                <h3 class="timeline-role">Aspiring Software Engineer</h3>
+                <h4 class="timeline-company">Open for Industry Roles &amp; Internships &bull; Fresher</h4>
+                <p class="timeline-description">
+                  Currently seeking opportunities to apply practical programming, Data Structures, and analytical problem-solving skills to real-world software systems.
+                </p>
+                <div class="timeline-tags">
+                  <span class="rounded-tag">Software Development</span>
+                  <span class="rounded-tag">Data Science</span>
+                  <span class="rounded-tag">Problem Solving</span>
+                  <span class="rounded-tag">Python &amp; Java</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal" data-timeline-cat="education">
+              <div class="timeline-node-marker" aria-hidden="true">
+                <span class="node-inner-dot"></span>
+              </div>
+              <div class="timeline-card surface-card">
+                <div class="timeline-card-header">
+                  <span class="timeline-date-badge">2025 &ndash; 2026</span>
+                  <span class="timeline-pill pill-grade">CGPA: 7.10</span>
+                </div>
+                <h3 class="timeline-role">B.E. in Computer Science &amp; Engineering (Data Science)</h3>
+                <h4 class="timeline-company">Adichunchanagiri Institute of Technology, Chikkamagaluru</h4>
+                <p class="timeline-description">
+                  Specialized in Data Science with core coursework in Data Structures, Algorithm Design, Database Management, and Object-Oriented Systems. Participated in project development and coding challenges.
+                </p>
+                <div class="timeline-tags">
+                  <span class="rounded-tag">Data Structures</span>
+                  <span class="rounded-tag">Database Architecture</span>
+                  <span class="rounded-tag">Data Analysis</span>
+                  <span class="rounded-tag">OOP</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal" data-timeline-cat="projects">
+              <div class="timeline-node-marker" aria-hidden="true">
+                <span class="node-inner-dot"></span>
+              </div>
+              <div class="timeline-card surface-card">
+                <div class="timeline-card-header">
+                  <span class="timeline-date-badge">Major Project</span>
+                  <span class="timeline-pill pill-featured">Featured Project</span>
+                </div>
+                <h3 class="timeline-role">Street Light Using Solar Panel &amp; LDR</h3>
+                <h4 class="timeline-company">Hardware-Software Automation &bull; 1 Week Sprint</h4>
+                <p class="timeline-description">
+                  Developed an intelligent, solar-powered street lighting system using solar panels, rechargeable battery, charge controller, and high-efficiency LED lights. Integrated an LDR sensor to automatically detect ambient light levels and optimize power consumption.
+                </p>
+                <div class="timeline-tags">
+                  <span class="rounded-tag">Solar Energy</span>
+                  <span class="rounded-tag">LDR Sensors</span>
+                  <span class="rounded-tag">Power Optimization</span>
+                  <span class="rounded-tag">IoT Automation</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal" data-timeline-cat="projects">
+              <div class="timeline-node-marker" aria-hidden="true">
+                <span class="node-inner-dot"></span>
+              </div>
+              <div class="timeline-card surface-card">
+                <div class="timeline-card-header">
+                  <span class="timeline-date-badge">Certification</span>
+                  <span class="timeline-pill pill-cert">Infosys Springboard</span>
+                </div>
+                <h3 class="timeline-role">Introduction to Unix Certification</h3>
+                <h4 class="timeline-company">Infosys Springboard Learning Platform</h4>
+                <p class="timeline-description">
+                  Completed in-depth technical training on Unix operating system fundamentals, shell commands, process management, text processing pipelines, and bash scripting.
+                </p>
+                <div class="timeline-tags">
+                  <span class="rounded-tag">Unix OS</span>
+                  <span class="rounded-tag">Shell Scripting</span>
+                  <span class="rounded-tag">CLI Navigation</span>
+                  <span class="rounded-tag">Process Mgmt</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal" data-timeline-cat="education">
+              <div class="timeline-node-marker" aria-hidden="true">
+                <span class="node-inner-dot"></span>
+              </div>
+              <div class="timeline-card surface-card">
+                <div class="timeline-card-header">
+                  <span class="timeline-date-badge">2023 &ndash; 2025</span>
+                  <span class="timeline-pill pill-grade">Score: 85.83%</span>
+                </div>
+                <h3 class="timeline-role">Pre-University Course (PUC) &ndash; Science</h3>
+                <h4 class="timeline-company">BGS VS PU College, Mudigere</h4>
+                <p class="timeline-description">
+                  Completed rigorous pre-university curriculum focusing on analytical mathematics, physics, chemistry, and foundational computer science principles.
+                </p>
+                <div class="timeline-tags">
+                  <span class="rounded-tag">Mathematics</span>
+                  <span class="rounded-tag">Computer Science</span>
+                  <span class="rounded-tag">Physics</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal" data-timeline-cat="education">
+              <div class="timeline-node-marker" aria-hidden="true">
+                <span class="node-inner-dot"></span>
+              </div>
+              <div class="timeline-card surface-card">
+                <div class="timeline-card-header">
+                  <span class="timeline-date-badge">2022 &ndash; 2023</span>
+                  <span class="timeline-pill pill-grade">Distinction: 91.04%</span>
+                </div>
+                <h3 class="timeline-role">Secondary School Leaving Certificate (SSLC)</h3>
+                <h4 class="timeline-company">GHP School, Mudigere</h4>
+                <p class="timeline-description">
+                  Graduated with exemplary academic distinction (91.04%), building strong quantitative fundamentals and logical reasoning skills.
+                </p>
+                <div class="timeline-tags">
+                  <span class="rounded-tag">Distinction 91%</span>
+                  <span class="rounded-tag">Foundational Sciences</span>
+                  <span class="rounded-tag">Mathematics</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SECTION 5: FEATURED PROJECTS (SAGE)                     -->
+    <!-- ======================================================= -->
+    <section id="projects" class="section section-sage projects-section" aria-labelledby="projects-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-eyebrow">04 &middot; Selected Work</span>
+          <h2 id="projects-title" class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Click any project card or thumbnail to inspect its architecture, technical highlights, and implementation details.</p>
+        </header>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="surface-card project-card reveal" data-project-id="project-solar">
+            <div class="project-thumbnail-wrapper" role="button" tabindex="0" data-project-target="project-solar" aria-label="Open detailed view for Smart Solar Street Light System">
+              <img src="project-solar.jpg" alt="Smart Solar Street Light System Thumbnail" class="project-thumbnail-img" loading="lazy">
+              <div class="thumbnail-hover-overlay" aria-hidden="true">
+                <span class="inspect-btn-badge">Inspect Architecture</span>
+              </div>
+              <span class="thumbnail-tag-pill">IoT &bull; Hardware</span>
+            </div>
+
+            <div class="project-card-body">
+              <div class="project-header-meta">
+                <span class="project-quest-num">Project 01</span>
+                <span class="project-badge-flag">Featured</span>
+              </div>
+
+              <h3 class="project-card-title">
+                <button type="button" class="btn-project-title-link" data-project-target="project-solar">
+                  Smart Solar Street Light System
+                </button>
+              </h3>
+
+              <p class="project-card-excerpt">
+                Autonomous street lighting system combining solar PV panels, LDR ambient light sensors, and rechargeable controllers to dynamically optimize municipal energy draw.
+              </p>
+
+              <ul class="project-tech-pills" role="list">
+                <li>Solar PV Panel</li>
+                <li>LDR Sensor</li>
+                <li>Charge Controller</li>
+                <li>Energy Optimization</li>
+              </ul>
+
+              <div class="project-action-links">
+                <button type="button" class="btn btn-primary btn-sm btn-view-specs" data-project-target="project-solar" aria-label="Inspect specifications for Solar Street Light">
+                  View Details
+                </button>
+                <a href="https://github.com/Namana-code" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-repo-link" aria-label="Source code on GitHub">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="surface-card project-card reveal" data-project-id="project-algo">
+            <div class="project-thumbnail-wrapper" role="button" tabindex="0" data-project-target="project-algo" aria-label="Open detailed view for Algorithm Visualizer">
+              <img src="project-algo.jpg" alt="Algorithm and Data Structures Visualizer Thumbnail" class="project-thumbnail-img" loading="lazy">
+              <div class="thumbnail-hover-overlay" aria-hidden="true">
+                <span class="inspect-btn-badge">Inspect Architecture</span>
+              </div>
+              <span class="thumbnail-tag-pill">DSA &bull; Python</span>
+            </div>
+
+            <div class="project-card-body">
+              <div class="project-header-meta">
+                <span class="project-quest-num">Project 02</span>
+                <span class="project-badge-flag">Interactive</span>
+              </div>
+
+              <h3 class="project-card-title">
+                <button type="button" class="btn-project-title-link" data-project-target="project-algo">
+                  Algorithm &amp; DSA Visualizer
+                </button>
+              </h3>
+
+              <p class="project-card-excerpt">
+                Step-by-step interactive simulator illustrating sorting algorithms, binary search trees, and graph traversal with real-time complexity meters.
+              </p>
+
+              <ul class="project-tech-pills" role="list">
+                <li>Python</li>
+                <li>Algorithms</li>
+                <li>Data Structures</li>
+                <li>Complexity Analysis</li>
+              </ul>
+
+              <div class="project-action-links">
+                <button type="button" class="btn btn-primary btn-sm btn-view-specs" data-project-target="project-algo" aria-label="Inspect specifications for Algorithm Visualizer">
+                  View Details
+                </button>
+                <a href="https://github.com/Namana-code" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-repo-link" aria-label="Source code on GitHub">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="surface-card project-card reveal" data-project-id="project-unix">
+            <div class="project-thumbnail-wrapper" role="button" tabindex="0" data-project-target="project-unix" aria-label="Open detailed view for Unix Log Monitor">
+              <img src="project-unix.jpg" alt="Unix Server Log Monitor and CLI Pipeline Thumbnail" class="project-thumbnail-img" loading="lazy">
+              <div class="thumbnail-hover-overlay" aria-hidden="true">
+                <span class="inspect-btn-badge">Inspect Architecture</span>
+              </div>
+              <span class="thumbnail-tag-pill">Systems &bull; Unix</span>
+            </div>
+
+            <div class="project-card-body">
+              <div class="project-header-meta">
+                <span class="project-quest-num">Project 03</span>
+                <span class="project-badge-flag">CLI Tooling</span>
+              </div>
+
+              <h3 class="project-card-title">
+                <button type="button" class="btn-project-title-link" data-project-target="project-unix">
+                  Unix Automated Log Monitor
+                </button>
+              </h3>
+
+              <p class="project-card-excerpt">
+                Bash automation utility engineered to parse syslog streams, inspect server memory and disk health, and generate automated diagnostic summaries.
+              </p>
+
+              <ul class="project-tech-pills" role="list">
+                <li>Unix Shell</li>
+                <li>Bash Scripting</li>
+                <li>Grep / Awk / Sed</li>
+                <li>Cron Automation</li>
+              </ul>
+
+              <div class="project-action-links">
+                <button type="button" class="btn btn-primary btn-sm btn-view-specs" data-project-target="project-unix" aria-label="Inspect specifications for Unix Log Monitor">
+                  View Details
+                </button>
+                <a href="https://github.com/Namana-code" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-repo-link" aria-label="Source code on GitHub">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="surface-card project-card reveal" data-project-id="project-data">
+            <div class="project-thumbnail-wrapper" role="button" tabindex="0" data-project-target="project-data" aria-label="Open detailed view for Data Science Dashboard">
+              <img src="project-data.jpg" alt="Data Science Cyber Analytics Dashboard Thumbnail" class="project-thumbnail-img" loading="lazy">
+              <div class="thumbnail-hover-overlay" aria-hidden="true">
+                <span class="inspect-btn-badge">Inspect Architecture</span>
+              </div>
+              <span class="thumbnail-tag-pill">Analytics &bull; ML</span>
+            </div>
+
+            <div class="project-card-body">
+              <div class="project-header-meta">
+                <span class="project-quest-num">Project 04</span>
+                <span class="project-badge-flag">Data Science</span>
+              </div>
+
+              <h3 class="project-card-title">
+                <button type="button" class="btn-project-title-link" data-project-target="project-data">
+                  Cyber-Analytics Data Suite
+                </button>
+              </h3>
+
+              <p class="project-card-excerpt">
+                Data science suite performing statistical distributions, multi-variable correlation analysis, outlier detection, and predictive modeling evaluations.
+              </p>
+
+              <ul class="project-tech-pills" role="list">
+                <li>Python</li>
+                <li>Pandas &amp; NumPy</li>
+                <li>Data Preprocessing</li>
+                <li>Statistical Models</li>
+              </ul>
+
+              <div class="project-action-links">
+                <button type="button" class="btn btn-primary btn-sm btn-view-specs" data-project-target="project-data" aria-label="Inspect specifications for Data Science Suite">
+                  View Details
+                </button>
+                <a href="https://github.com/Namana-code" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-repo-link" aria-label="Source code on GitHub">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PROJECT DETAIL MODAL DIALOG                               -->
+    <!-- ========================================================= -->
+    <dialog class="project-modal" id="project-modal" aria-labelledby="modal-project-title" aria-modal="true">
+      <div class="modal-window">
+        <div class="modal-titlebar">
+          <span class="modal-titlebar-text" id="modal-window-id">Project Specifications</span>
+          <button type="button" class="btn-modal-close" id="modal-close-btn" aria-label="Close specifications window">&#10005;</button>
+        </div>
+
+        <div class="modal-body-content">
+          <div class="modal-preview-frame">
+            <img src="" alt="Project Preview" id="modal-project-img" class="modal-img">
+            <span class="modal-category-badge" id="modal-project-category">Category</span>
+          </div>
+
+          <div class="modal-info-panel">
+            <div class="modal-meta-row">
+              <span class="modal-quest-num" id="modal-project-quest">Project 01</span>
+              <span class="modal-timeline-tag" id="modal-project-duration">Duration</span>
+            </div>
+
+            <h3 class="modal-heading" id="modal-project-title">Project Title</h3>
+            <p class="modal-tagline" id="modal-project-tagline">Tagline</p>
+
+            <div class="modal-section-group">
+              <h4 class="modal-section-title">Project Objectives &amp; Overview</h4>
+              <p class="modal-text" id="modal-project-description">Description</p>
+            </div>
+
+            <div class="modal-section-group">
+              <h4 class="modal-section-title">Implementation Details &amp; Key Features</h4>
+              <ul class="modal-bullets-list" id="modal-project-highlights"></ul>
+            </div>
+
+            <div class="modal-section-group">
+              <h4 class="modal-section-title">Technologies &amp; Hardware</h4>
+              <div class="modal-tech-chips" id="modal-project-tech"></div>
+            </div>
+
+            <div class="modal-actions-bar">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-repo-link">
+                View GitHub Repository &nearr;
+              </a>
+              <button type="button" class="btn btn-outline" id="modal-dismiss-btn">
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- ============================================================== -->
+    <!-- SECTION 6: CERTIFICATIONS & ACHIEVEMENTS (BABY PINK)           -->
+    <!-- ============================================================== -->
+    <section id="certifications" class="section section-pink certifications-section" aria-labelledby="certifications-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-eyebrow">05 &middot; Credentials</span>
+          <h2 id="certifications-title" class="section-title">CERTIFICATIONS &amp; ACHIEVEMENTS</h2>
+          <p class="section-subtitle">Continuous learning, technical growth and professional development.</p>
+          <div class="cert-summary-bar">
+            <span class="cert-summary-pill">
+              <span class="status-dot-pulse" aria-hidden="true"></span>
+              4 Completed Courses
+            </span>
+          </div>
+        </header>
+
+        <div class="certifications-grid">
+
+          <!-- Certificate 01: Python for Data Science (NPTEL) -->
+          <article class="surface-card cert-card reveal">
+            <div class="cert-preview-area cert-preview-available">
+              <iframe src="NPTEL_Certificate.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Python for Data Science Certificate Preview" class="cert-pdf-preview" loading="lazy"></iframe>
+              <div class="cert-preview-overlay-link">
+                <a href="NPTEL_Certificate.pdf" target="_blank" rel="noopener noreferrer" class="inspect-btn-badge">Open Full Certificate</a>
+              </div>
+              <span class="cert-category-badge">Data Science</span>
+            </div>
+
+            <div class="cert-card-body">
+              <div class="cert-meta-row">
+                <span class="cert-num">Certificate 01</span>
+                <span class="cert-status-badge">
+                  <span class="status-check" aria-hidden="true">&#10003;</span> Completed
+                </span>
+              </div>
+
+              <h3 class="cert-course-title">Python for Data Science</h3>
+              <p class="cert-org">Issued by <strong>NPTEL</strong></p>
+
+              <div class="cert-actions">
+                <a href="NPTEL_Certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  View Certificate &nearr;
+                </a>
+                <a href="NPTEL_Certificate.pdf" download="Namana_Shankar_Python_for_Data_Science_NPTEL.pdf" class="btn btn-secondary btn-sm">
+                  &#10515; Download Certificate
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificate 02: Introduction to Unix (Infosys Springboard) — Actual PDF attached -->
+          <article class="surface-card cert-card reveal">
+            <div class="cert-preview-area cert-preview-available">
+              <iframe src="certificate namana.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Introduction to Unix Certificate Preview" class="cert-pdf-preview" loading="lazy"></iframe>
+              <div class="cert-preview-overlay-link">
+                <a href="certificate namana.pdf" target="_blank" rel="noopener noreferrer" class="inspect-btn-badge">Open Full Certificate</a>
+              </div>
+              <span class="cert-category-badge">Operating Systems &amp; Unix</span>
+            </div>
+
+            <div class="cert-card-body">
+              <div class="cert-meta-row">
+                <span class="cert-num">Certificate 02</span>
+                <span class="cert-status-badge">
+                  <span class="status-check" aria-hidden="true">&#10003;</span> Completed
+                </span>
+              </div>
+
+              <h3 class="cert-course-title">Introduction to Unix</h3>
+              <p class="cert-org">Issued by <strong>Infosys Springboard</strong></p>
+
+              <div class="cert-actions">
+                <a href="certificate namana.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  View Certificate &nearr;
+                </a>
+                <a href="certificate namana.pdf" download="Namana_Shankar_Introduction_to_Unix.pdf" class="btn btn-secondary btn-sm">
+                  &#10515; Download Certificate
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificate 03: Introduction to Computer Architecture (Infosys Springboard) -->
+          <article class="surface-card cert-card reveal">
+            <div class="cert-preview-area cert-preview-available">
+              <iframe src="infosys ddco.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Introduction to Computer Architecture Certificate Preview" class="cert-pdf-preview" loading="lazy"></iframe>
+              <div class="cert-preview-overlay-link">
+                <a href="infosys ddco.pdf" target="_blank" rel="noopener noreferrer" class="inspect-btn-badge">Open Full Certificate</a>
+              </div>
+              <span class="cert-category-badge">Computer Science</span>
+            </div>
+
+            <div class="cert-card-body">
+              <div class="cert-meta-row">
+                <span class="cert-num">Certificate 03</span>
+                <span class="cert-status-badge">
+                  <span class="status-check" aria-hidden="true">&#10003;</span> Completed
+                </span>
+              </div>
+
+              <h3 class="cert-course-title">Introduction to Computer Architecture</h3>
+              <p class="cert-org">Issued by <strong>Infosys Springboard</strong></p>
+
+              <div class="cert-actions">
+                <a href="infosys ddco.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  View Certificate &nearr;
+                </a>
+                <a href="infosys ddco.pdf" download="Namana_Shankar_Computer_Architecture_Infosys.pdf" class="btn btn-secondary btn-sm">
+                  &#10515; Download Certificate
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificate 04: Java Programming Fundamentals (Infosys Springboard) -->
+          <article class="surface-card cert-card reveal">
+            <div class="cert-preview-area cert-preview-available">
+              <iframe src="infosys java.pdf#toolbar=0&navpanes=0&scrollbar=0" title="Java Programming Fundamentals Certificate Preview" class="cert-pdf-preview" loading="lazy"></iframe>
+              <div class="cert-preview-overlay-link">
+                <a href="infosys java.pdf" target="_blank" rel="noopener noreferrer" class="inspect-btn-badge">Open Full Certificate</a>
+              </div>
+              <span class="cert-category-badge">Programming</span>
+            </div>
+
+            <div class="cert-card-body">
+              <div class="cert-meta-row">
+                <span class="cert-num">Certificate 04</span>
+                <span class="cert-status-badge">
+                  <span class="status-check" aria-hidden="true">&#10003;</span> Completed
+                </span>
+              </div>
+
+              <h3 class="cert-course-title">Java Programming Fundamentals</h3>
+              <p class="cert-org">Issued by <strong>Infosys Springboard</strong></p>
+
+              <div class="cert-actions">
+                <a href="infosys java.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  View Certificate &nearr;
+                </a>
+                <a href="infosys java.pdf" download="Namana_Shankar_Java_Programming_Infosys.pdf" class="btn btn-secondary btn-sm">
+                  &#10515; Download Certificate
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- SECTION 7: VIDEO SHOWCASE (CREAM)                              -->
+    <!-- ============================================================== -->
+    <section id="video-showcase" class="section section-cream video-showcase-section" aria-labelledby="video-showcase-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-eyebrow">06 &middot; Portfolio Reel</span>
+          <h2 id="video-showcase-title" class="section-title">Highlight Reel</h2>
+          <p class="section-subtitle">A brief walkthrough of my engineering projects, academic journey, and technical capabilities — from IoT hardware to data science analytics.</p>
+        </header>
+
+        <div class="video-stage-wrapper surface-card reveal">
+
+          <div class="video-titlebar" aria-hidden="true">
+            <span class="video-titlebar-dots">
+              <span class="vtb-dot vtb-pink"></span>
+              <span class="vtb-dot vtb-cream"></span>
+              <span class="vtb-dot vtb-sage"></span>
+            </span>
+            <span class="video-titlebar-label">Portfolio Highlight Reel</span>
+            <span class="video-titlebar-badge">HD Demo</span>
+          </div>
+
+          <div class="video-frame-container">
+            <div class="video-play-overlay" id="video-play-overlay" role="button" tabindex="0" aria-label="Play portfolio reel video">
+              <div class="play-overlay-inner">
+                <span class="play-overlay-icon">&#9654;</span>
+                <span class="play-overlay-label">Watch Reel</span>
+              </div>
+            </div>
+
+            <video
+              id="showcase-video"
+              class="showcase-video-el"
+              controls
+              preload="metadata"
+              poster="project-solar.jpg"
+              aria-label="Namana Shankar portfolio highlight reel video"
+            >
+              <source src="WhatsApp Video 2026-10-07 at 9.49.05 AM.mp4" type="video/mp4">
+              <p class="video-fallback-msg">
+                Your browser does not support HTML5 video.
+                <a href="https://github.com/Namana-code" target="_blank" rel="noopener noreferrer">View my GitHub portfolio instead.</a>
+              </p>
+            </video>
+          </div>
+
+          <div class="video-controls-bar">
+            <button type="button" class="btn btn-primary btn-sm video-play-pause-btn" id="video-play-btn" aria-label="Play or pause the portfolio reel">
+              &#9654; Play Video
+            </button>
+            <div class="video-meta-chips">
+              <span class="video-meta-chip">Portfolio Reel</span>
+              <span class="video-meta-chip">B.E. CSE &middot; Data Science</span>
+              <span class="video-meta-chip">Adichunchanagiri Institute of Technology</span>
+            </div>
+          </div>
+
+          <figure class="video-caption-panel" role="region" aria-label="Video Caption">
+            <figcaption class="video-caption-body">
+              <div class="caption-text">
+                <strong class="caption-title">About This Reel</strong>
+                <p class="caption-desc">
+                  This highlight reel showcases Namana Shankar's core engineering projects — including the <em>Smart Solar Street Light IoT system</em>, <em>Unix log automation pipeline</em>, <em>Algorithm &amp; DSA Visualizer</em>, and <em>Cyber-Analytics Data Suite</em>, alongside academic milestones at Adichunchanagiri Institute of Technology.
+                </p>
+              </div>
+            </figcaption>
+            <div class="caption-stats-strip">
+              <div class="caption-stat">
+                <span class="cstat-val">4+</span>
+                <span class="cstat-label">Projects Showcased</span>
+              </div>
+              <div class="caption-stat">
+                <span class="cstat-val">3 min</span>
+                <span class="cstat-label">Reel Duration</span>
+              </div>
+              <div class="caption-stat">
+                <span class="cstat-val">2026</span>
+                <span class="cstat-label">Portfolio Edition</span>
+              </div>
+              <div class="caption-stat">
+                <span class="cstat-val">HD</span>
+                <span class="cstat-label">1080p Quality</span>
+              </div>
+            </div>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SECTION 8: TESTIMONIALS (SAGE)                          -->
+    <!-- ======================================================= -->
+    <section id="testimonials" class="section section-sage testimonials-section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">07 &middot; Endorsements</span>
+          <h2 id="testimonials-title" class="section-title">Testimonials &amp; Feedback</h2>
+        </header>
+
+        <div class="testimonials-grid">
+          <article class="surface-card testimonial-card reveal">
+            <div class="testimonial-quote-mark" aria-hidden="true">&ldquo;</div>
+            <div class="testimonial-rating" aria-label="5 out of 5 stars">
+              <span class="star-row">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <p class="testimonial-quote">
+              Namana shows exceptional analytical ability and problem-solving drive. Her commitment to clean architecture and reliable execution is inspiring.
+            </p>
+            <div class="testimonial-author">
+              <span class="author-name">Project Mentor</span>
+              <span class="author-role">Adichunchanagiri Institute of Technology</span>
+            </div>
+          </article>
+
+          <article class="surface-card testimonial-card reveal">
+            <div class="testimonial-quote-mark" aria-hidden="true">&ldquo;</div>
+            <div class="testimonial-rating" aria-label="5 out of 5 stars">
+              <span class="star-row">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <p class="testimonial-quote">
+              Dedicated, quick at grasping complex concepts, and a supportive team player during hackathons and engineering sprints.
+            </p>
+            <div class="testimonial-author">
+              <span class="author-name">Engineering Peer</span>
+              <span class="author-role">CSE Dept. Collaborator</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SECTION 9: INTERACTIVE ASSISTANT (BABY PINK)            -->
+    <!-- ======================================================= -->
+    <section id="chat" class="section section-pink chat-section" aria-labelledby="chat-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">08 &middot; Quick Q&amp;A</span>
+          <h2 id="chat-title" class="section-title">Portfolio Assistant</h2>
+          <p class="section-subtitle">Ask a quick question about my technical stack, projects, or availability for internships and placements.</p>
+        </header>
+
+        <div class="surface-card assistant-chat-card reveal">
+          <div class="terminal-titlebar">
+            <span class="terminal-title">Namana's Portfolio Assistant</span>
+            <span class="terminal-badge">
+              <span class="status-dot-pulse" aria-hidden="true"></span> Online
+            </span>
+          </div>
+
+          <div class="terminal-messages" id="chat-messages" role="log" aria-live="polite">
+            <div class="chat-msg bot-msg">
+              <span class="chat-sender">Assistant</span>
+              <span class="chat-body">Hello! I'm Namana's portfolio assistant. What would you like to know about her background, technical skills, or projects?</span>
+            </div>
+          </div>
+
+          <div class="chat-quick-prompts">
+            <button type="button" class="btn-prompt" data-query="What are your core programming languages?">Core Languages</button>
+            <button type="button" class="btn-prompt" data-query="Tell me about your featured solar project.">Solar Project</button>
+            <button type="button" class="btn-prompt" data-query="Are you open for full-time opportunities?">Availability</button>
+          </div>
+
+          <form class="terminal-input-bar" id="chat-form">
+            <input type="text" id="chat-input" class="chat-input" placeholder="Ask about skills, projects, or availability..." autocomplete="off" aria-label="Type your message">
+            <button type="submit" class="btn btn-primary btn-sm btn-send" aria-label="Send message">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- SECTION 10: CONTACT (CREAM)                             -->
+    <!-- ======================================================= -->
+    <section id="contact" class="section section-cream contact-section" aria-labelledby="contact-title">
+      <div class="container contact-container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">09 &middot; Communication</span>
+          <h2 id="contact-title" class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Whether you have a software engineering internship, placement opportunity, or project collaboration in mind — I'd love to connect.</p>
+        </header>
+
+        <div class="contact-grid">
+
+          <!-- Direct Contact Cards -->
+          <div class="contact-cards reveal">
+            <a href="mailto:namanashankar@example.com" class="surface-card contact-card" aria-label="Send email to Namana Shankar">
+              <span class="contact-card-icon" aria-hidden="true">&#9993;</span>
+              <div class="contact-card-info">
+                <span class="contact-card-label">Email Me</span>
+                <span class="contact-card-val">namanashankar@example.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/Namana-code" target="_blank" rel="noopener noreferrer" class="surface-card contact-card" aria-label="View GitHub profile">
+              <span class="contact-card-icon" aria-hidden="true">&#128187;</span>
+              <div class="contact-card-info">
+                <span class="contact-card-label">GitHub</span>
+                <span class="contact-card-val">github.com/Namana-code</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/namana-shankar-525081388" target="_blank" rel="noopener noreferrer" class="surface-card contact-card" aria-label="View LinkedIn profile">
+              <span class="contact-card-icon" aria-hidden="true">&#128188;</span>
+              <div class="contact-card-info">
+                <span class="contact-card-label">LinkedIn</span>
+                <span class="contact-card-val">namana-shankar</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="surface-card contact-form reveal" id="contact-form" action="#" method="POST" novalidate aria-label="Contact form">
+            <div class="contact-form-header">
+              <h3 class="contact-form-title">Send a Message</h3>
+              <p class="contact-form-subtitle">I typically respond within 24 hours.</p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cf-name">Your Name</label>
+              <input type="text" id="cf-name" name="name" class="form-input" placeholder="Jane Doe" required autocomplete="name" aria-required="true">
+              <span class="form-err" id="cf-name-err" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cf-email">Email Address</label>
+              <input type="email" id="cf-email" name="email" class="form-input" placeholder="you@company.com" required autocomplete="email" aria-required="true">
+              <span class="form-err" id="cf-email-err" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cf-subject">Subject</label>
+              <input type="text" id="cf-subject" name="subject" class="form-input" placeholder="Internship / Software Engineering Opportunity" required aria-required="true">
+              <span class="form-err" id="cf-subject-err" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" class="form-input form-textarea" placeholder="Tell me about the role, team, or project..." rows="5" required aria-required="true"></textarea>
+              <span class="form-err" id="cf-message-err" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn" id="cf-submit-btn">
+              Send Message &rarr;
+            </button>
+
+            <div class="form-status" id="cf-status" role="status" aria-live="polite"></div>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- FOOTER (DEEP SAGE)                                        -->
+  <!-- ========================================================= -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-container">
+
+      <div class="footer-socials">
+        <a href="https://github.com/Namana-code" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile">
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/namana-shankar-525081388?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+          <span>LinkedIn</span>
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Namana Shankar. Software Engineer &middot; CSE (Data Science).
+      </p>
+
+      <a href="#hero" class="back-to-top" aria-label="Back to top of page">
+        <span class="btt-icon" aria-hidden="true">&uarr;</span> Back to top
+      </a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
